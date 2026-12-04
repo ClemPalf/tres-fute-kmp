@@ -31,3 +31,4 @@ dependencyResolutionManagement {
 include(":core:mvi")
 include(":core:engine")
 include(":core:storage")
+include(":core:solver")
